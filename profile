@@ -16,12 +16,11 @@ if [ -n "$BASH_VERSION" ]; then
     fi
 fi
 
-# set PATH so it includes user's private bin if it exists
-if [ -d "$HOME/bin" ] ; then
-    PATH="$HOME/bin:$PATH"
-fi
-
-# set PATH so it includes user's private bin if it exists
-if [ -d "$HOME/.local/bin" ] ; then
-    PATH="$HOME/.local/bin:$PATH"
-fi
+# Modular PATH expansion (2026-05-17)
+for _dir in "$HOME/bin" "$HOME/.local/bin" "$HOME/usr/bin" "$HOME/doutorado/bin"; do
+    if [ -d "$_dir" ] && [[ ":$PATH:" != *":$_dir:"* ]]; then
+        PATH="$_dir:$PATH"
+    fi
+done
+unset _dir
+export PATH
