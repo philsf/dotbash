@@ -8,9 +8,9 @@ export BEAST="$DOC_ROOT/usr/BEAST/beast-latest"
 export TREESTAT="$DOC_ROOT/usr/BEAST/treestat-latest"
 export TRACER="$DOC_ROOT/usr/BEAST/tracer-latest"
 
-## Debian-related environment vars (2013-10-25)
-export EMAIL="philsf79@gmail.com"
-export DEBEMAIL="Felipe Figueiredo <philsf79@gmail.com>"
+## Debian-related environment vars (2013-10-25; updated 2026-05-20)
+export DEBFULLNAME="Felipe Figueiredo"
+export DEBEMAIL="philsf79@gmail.com"
 
 # Alias hub (for git) (2016-01-23)
 if command -v hub >/dev/null 2>&1; then
