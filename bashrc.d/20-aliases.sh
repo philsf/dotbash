@@ -21,6 +21,7 @@ alias la='ls -A'
 alias l='ls -CF'
 alias df="df -h"
 alias du="du -h"
+alias free='free -h'
 alias cp="cp -i"
 alias mv="mv -i"
 alias rm="rm -i"
