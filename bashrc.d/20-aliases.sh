@@ -35,5 +35,7 @@ alias alert='notify-send -i gnome-terminal "[$?] $(history|tail -n1|sed -e '\''s
 # Fix locate in encrypted homedir (2015-08-06) with a local db
 # Fix: using fscrypt instead of ecryptfs (2025-10-21)
 # Locate subsystem (fscrypt target)
-alias updatedb-home="updatedb --localpaths=$HOME --output=$HOME/usr/locatedb"
 alias locate='locate -d /var/cache/locate/locatedb:$HOME/usr/locatedb'
+
+## updatedb converted into a script in ~/bin to add prunefs on FUSE fs's (2026-08-14)
+# alias updatedb-home="updatedb --localpaths=$HOME --output=$HOME/usr/locatedb"
